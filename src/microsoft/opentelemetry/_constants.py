@@ -43,6 +43,8 @@ _SUPPORTED_INSTRUMENTED_LIBRARIES = (
     "openai_agents",
     "semantic_kernel",
     "agent_framework",
+    "botocore",
+    "bedrock",
 )
 
 # Libraries disabled by default when A365 is enabled (agent workloads

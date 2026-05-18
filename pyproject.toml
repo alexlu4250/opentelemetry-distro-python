@@ -37,6 +37,7 @@ dependencies = [
     "opentelemetry-instrumentation-urllib==0.61b0",
     "opentelemetry-instrumentation-urllib3==0.61b0",
     "opentelemetry-instrumentation-logging==0.61b0",
+    "opentelemetry-instrumentation-botocore==0.61b0",
     "opentelemetry-instrumentation-openai-agents-v2==0.1.0",
     "opentelemetry-instrumentation-openai-v2==2.3b0",
     "opentelemetry-resource-detector-azure<1.0.0,>=0.1.5",
@@ -83,6 +84,7 @@ docs = [
 langchain = "microsoft.opentelemetry._genai._langchain._tracer_instrumentor:LangChainInstrumentor"
 semantic_kernel = "microsoft.opentelemetry._semantic_kernel._trace_instrumentor:SemanticKernelInstrumentor"
 agent_framework = "microsoft.opentelemetry._agent_framework._trace_instrumentor:AgentFrameworkInstrumentor"
+bedrock = "microsoft.opentelemetry._bedrock._trace_instrumentor:BedrockInstrumentor"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
